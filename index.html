@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo (2).png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Full Stack Developer</p>
+                <h1>Hi, I'm <span>Shantanu Umate</span><br> from India</h1>
+            </div>
+        </div>
+    </div>
+    <!-----------------about---------------->
+    <div id="about">
+        <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img id="img" src="images/user.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am a passionate Full Stack Developer and Computer Engineering student, eager to build creative, responsive,
+                     and user-friendly websites. I enjoy learning new technologies and solving real-world problems through innovation.</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('Experiance')">Experiance</p>
+                    <p class="tab-links" onclick="opentab('Education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="Skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Creating intuitive, visually appealing interfaces with user-focused designs, 
+                            smooth navigation, and seamless digital experiences that enhance usability and engagement.</li>
+                         <li><span>Web Development</span><br>Building responsive, modern websites using HTML, CSS, JavaScript, and other
+                             technologies to deliver fast, functional, and user-friendly experiences.</li>
+                          <li><span>App Development</span><br>Developing user-friendly mobile applications with modern technologies, 
+                            clean interfaces, smooth performance, and practical features for everyday needs.</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="Experiance">
+                    <ul>
+                        <li><span>Web & App Development</span><br>Creating responsive websites and user-friendly mobile applications using modern technologies,
+                             focusing on attractive designs, smooth functionality, innovative solutions, and seamless experiences across different devices and platforms.</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="Education">
+                    <ul>
+                        <li><span>2026</span><br>Persuing B.tech in Computer Engineering At Sandipani Technical Campus Latur</li>
+                         <li><span>2025</span><br>Diploma in Computer Engineering At GraminTechnical ANd Management Campus Nanded</li>
+                          <li><span>2023</span><br>Passed Out SSC Board Exam At Vivekanand Madhyamik Vidhyalay Hadgaon</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <!----------------services------------>
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fas fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Creating modern, responsive, and attractive websites with clean layouts, creative animations, interactive elements, and smooth 
+                        navigation to deliver engaging user experiences across different devices and screen sizes.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                  <div>
+                    <i class="fa-sharp fa-solid fa-crop"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>UI/UX Design focuses on creating visually appealing, user-friendly, and responsive interfaces.
+                         It combines creative layouts, smooth navigation, interactive elements, and seamless user experiences to make digital products effective and engaging.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                  <div>
+                    <i class="fa-solid fa-mobile"></i>
+                    <h2>App Design</h2>
+                    <p>Designing intuitive, visually appealing, and user-friendly mobile applications with modern interfaces, smooth navigation, interactive features, 
+                        and responsive layouts to ensure seamless experiences across different screen sizes and devices.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--------------------Portfolio-------------------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work1.webp">
+                    <div class="layer">
+                        <h3>Resume Scanner Website</h3>
+                        <p>Resume Scanner: Analyzes resumes, evaluates skills, and provides instant improvement suggestions.</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work2.webp">
+                    <div class="layer">
+                        <h3>Movie Website</h3>
+                        <p>Movie Website: Showcases popular movies, details, and an engaging browsing experience.</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work3.webp">
+                    <div class="layer">
+                        <h3>Task Manager Website</h3>
+                        <p>Task Manager: Organizes daily tasks, tracks progress, and improves productivity.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">see more</a>
+        </div>
+    </div>
+
+    <!-------------contact-------------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> kunalumate@gmail.com</p>
+                    <p><i class="fa-sharp fa-solid fa-square-phone"></i> 8999059678</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1A6zZeon7Z/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://github.com/kunalumate72-web"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=s3orugc"><i class="fa-brands fa-square-instagram"></i></a>
+                    </div>
+                    <a href="images/My-CV.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Shantanu. <i class="fa-sharp fa-regular fa-heart"></i> All Rights Reserved. Designed & Developed by Shantanu.</p>
+        </div>
+    </div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+
+        }
+    </script>
+
+    <script>
+
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    
+<script>
+const scriptURL = 'https://script.google.com/macros/s/AKfycbxgGqbpIW0aYM7fMp1Aq-a_24CqG8UBXvzdfOPiezLtLqwDASnUZmS1rtFXVsTEVVE/exec';
+
+const form = document.forms['submit-to-google-sheet'];
+
+form.addEventListener('submit', e => {
+    e.preventDefault();
+
+    const submitButton = form.querySelector('[type="submit"]');
+
+    submitButton.disabled = true;
+    submitButton.textContent = 'Sending...';
+
+    fetch(scriptURL, {
+        method: 'POST',
+        body: new FormData(form),
+        mode: 'no-cors'
+    })
+    .then(() => {
+        alert('Message sent successfully!');
+        form.reset();
+    },5000)
+    .catch(error => {
+        console.error('Error!', error.message);
+        alert('Something went wrong!');
+    })
+    .finally(() => {
+        submitButton.disabled = false;
+        submitButton.textContent = 'Send Message';
+    });
+});
+form.reset()
+</script>
+
+</body>
+</html>
